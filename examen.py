@@ -42,4 +42,11 @@
 # Recorrer las listas con un for para mostrar destinos y costos.
 
 
-print ("hola")
+print ("TERMINAL DE EXPLORACION ESPACIAL")
+a = input ("pon tu nombre")
+print ("el nombre del piloto es:", a)
+print ("bienvenido/a:",a )
+destinos = ["luna","marte","saturno"]
+valor_de_cada_viaje = [20,35,50]
+combustible = 100
+print  ("cantidad de combustible:",combustible)
