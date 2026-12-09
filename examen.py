@@ -40,3 +40,6 @@
 
 # Mostrar el estado de la nave.
 # Recorrer las listas con un for para mostrar destinos y costos.
+
+
+print ("hola")
