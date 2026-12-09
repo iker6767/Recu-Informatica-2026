@@ -43,10 +43,32 @@
 
 
 print ("TERMINAL DE EXPLORACION ESPACIAL")
-a = input ("pon tu nombre")
+a = "iker"#input ("pon tu nombre")
 print ("el nombre del piloto es:", a)
 print ("bienvenido/a:",a )
 destinos = ["luna","marte","saturno"]
 valor_de_cada_viaje = [20,35,50]
-combustible = 100
+combustible = 45
 print  ("cantidad de combustible:",combustible)
+
+
+
+print (destinos)
+print (valor_de_cada_viaje)
+
+print("1. luna")
+print("2. marte ")
+print("3. saturno")
+opcion = int(input("Elegí una opción: "))-1
+
+print("Seleccionaste ir a",destinos[opcion],"te cuesta",valor_de_cada_viaje[opcion])
+gasto = valor_de_cada_viaje[opcion]
+
+
+
+if(gasto>combustible):
+   print ("si el combustible es menor no se puede viajar")
+else: 
+   print("se puede viajar")   
+   combustible = combustible-gasto
+   print ("el combustible que queda es:",combustible)
